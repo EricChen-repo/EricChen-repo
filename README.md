@@ -1,20 +1,14 @@
-🙋‍♂️ ## Introducing Myself
+## 🙋‍♂️ Introducing Myself
 
-Hey there! I'm Eric! I'm currently a student at the University of California, Davis majoring in Economics & Statistics with a passion for financial and product analytics! I grew up around design and still actively bring in creative ideas to my analytics projects. 
+Hey there! I'm Eric! I'm currently a student at the University of California, Davis majoring in Economics & Statistics with a passion for financial and product analytics! 
 
-📚 Projects
+### 📚 Projects
 
-<!--
-**EricChen-repo/EricChen-repo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Explore my projects here!
 
-Here are some ideas to get you started:
+### 🛠️ Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Language: SQL, Python, R, Stata
+- Database: MySQL
+- Visualization: Tableau
+- Spreadsheet: Excel, Google Sheets
