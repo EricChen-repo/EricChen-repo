@@ -1,4 +1,8 @@
-## Hi there 👋
+🙋‍♂️ ## Introducing Myself
+
+Hey there! I'm Eric! I'm currently a student at the University of California, Davis majoring in Economics & Statistics with a passion for financial and product analytics! I grew up around design and still actively bring in creative ideas to my analytics projects. 
+
+📚 Projects
 
 <!--
 **EricChen-repo/EricChen-repo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
