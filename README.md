@@ -4,7 +4,7 @@ Hey there! I'm Eric! I'm currently a student at the University of California, Da
 
 ### 📚 Projects
 
-Explore my projects here!
+Explore my projects [here](https://github.com/EricChen-repo/Portfolio-Guide)!
 
 ### 🛠️ Tools
 
