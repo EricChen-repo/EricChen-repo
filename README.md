@@ -12,3 +12,7 @@ Explore my projects here!
 - Database: MySQL
 - Visualization: Tableau
 - Spreadsheet: Excel, Google Sheets
+
+### 📒 Contact
+
+- [LinkedIn](www.linkedin.com/in/ericchen23)
