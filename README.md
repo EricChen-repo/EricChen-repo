@@ -15,4 +15,4 @@ Explore my projects here!
 
 ### 📒 Contact
 
-- [LinkedIn](www.linkedin.com/in/ericchen23)
+- [LinkedIn](https://www.linkedin.com/in/ericchen23)
